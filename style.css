@@ -1,0 +1,203 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #480202;
+    font-family: Arial, sans-serif;
+    ;
+    
+   
+}
+
+header {
+   width: 100%;
+    background-color: #250909;
+    color: white;
+    position:sticky;
+    text-align: left;
+    margin: 0;
+    padding: 0;
+    top: 0;
+    z-index: 1;
+
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 2px 10px;
+       
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        #navlinks ul{
+            padding:0px;
+            margin:0px;
+            background-color:#EDEDED;
+            list-style:none;
+            
+        }
+           
+
+            li {
+                margin-left: 20px;
+                display: inline;
+               
+
+                a {
+                    text-decoration: none;
+                    color: #faf8f8;
+                    font-size: 15px;
+                   
+
+                    &:hover {
+                        color: #001c3a;
+                    }
+                }
+            }
+    }
+}
+
+
+
+section.home-section {
+    background-color: #480202;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    margin-top: 10px;
+    float: right;
+    font-family: 'Times New Roman', Times, serif;
+    animation: fadeIn 2s ease-in-out;
+    
+    }
+
+    
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            font-family: 'Times New Roman', Times, serif;
+            animation: slideIn 1s ease-in-out;
+        }
+
+        
+        
+    section.about-section {
+        background-color: #701a1a;
+        
+        padding: 20px;
+        border-radius: 8px;
+        text-align: left;
+        margin: 20px;
+        margin-top: 50px;
+        align-items: center;
+       
+            
+        .about-image{
+                
+                top:50px;
+                right: 20px;
+                margin-left: 950px;
+            
+            }
+            .about-title {
+                font-size: 28px;
+                margin-bottom: 10px;
+                color: #fdf9f9;
+                font-family: 'Times New Roman', Times, serif;
+                text-align: left;
+                margin-left: 350px;
+                
+               
+            }
+
+            .about-text {
+                font-size: 18px;
+                color: #ffffff;
+                margin-top: 10px;
+                margin-left: 350px;
+               text-align: justify;
+               font-family: 'Times New Roman', Times, serif;
+               margin-right: 350px;
+            
+
+            }
+            .about-video {
+                margin-top: 20px;
+                margin-left: 350px;
+                border-radius: 8px;
+                opacity: 10;
+            }
+        
+    }
+ 
+       section.mugiwara-section {
+        background-color: #480202;
+        
+        padding: 20px;
+        border-radius: 8px;
+        text-align: left;
+        margin: 20px;
+        margin-top: 50px;
+        align-items: center; 
+
+            .mugiwara-image{
+                top:50px;
+                right: 20px;
+                margin-left: 600px;
+            }
+            .mugiwara-title {
+                font-size: 28px;
+                margin-bottom: 10px;
+                color: #fcf9f9;
+                font-family: 'Times New Roman', Times, serif;
+                text-align: center;
+               
+                
+               
+            }
+                .mugiwara-text {
+                font-size: 18px;
+                color: #ffffff;
+                margin-top: 10px;
+                margin-left: 350px;
+               text-align: justify; }
+
+               
+                
+    }
+
+      
+            
+    
+
+       @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+       }
+
+       @keyframes slideIn {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(0); }
+       }
+
+
+        
+      
+            
+           
+                
+               
+            
